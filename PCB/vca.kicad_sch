@@ -532,12 +532,6 @@
 		)
 	)
 	(junction
-		(at 151.13 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1452c5c6-6656-4580-929a-69e58e584d5f")
-	)
-	(junction
 		(at 88.9 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -554,6 +548,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "76fb04e7-6026-4283-abf3-1fc19c62b3b6")
+	)
+	(junction
+		(at 151.13 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9bc630a-679a-48f6-882c-2f961bfe51ed")
 	)
 	(junction
 		(at 113.03 116.84)
@@ -583,16 +583,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 31.75) (xy 158.75 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5939d55b-3d10-4343-a630-4fa6cd7e14df")
-	)
-	(wire
-		(pts
 			(xy 88.9 50.8) (xy 101.6 50.8)
 		)
 		(stroke
@@ -600,6 +590,16 @@
 			(type default)
 		)
 		(uuid "678e6bc3-de4b-4059-a9ab-531edc1ebda7")
+	)
+	(wire
+		(pts
+			(xy 158.75 34.29) (xy 151.13 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "761541cc-8be6-4d49-bffc-28f68c82535b")
 	)
 	(wire
 		(pts
@@ -653,7 +653,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 34.29) (xy 88.9 50.8)
+			(xy 88.9 31.75) (xy 88.9 50.8)
 		)
 		(stroke
 			(width 0)
@@ -690,26 +690,6 @@
 			(type default)
 		)
 		(uuid "b800cd41-5860-4bb7-a8ac-93dac1369af0")
-	)
-	(wire
-		(pts
-			(xy 158.75 34.29) (xy 88.9 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8838e26-03c3-44c0-8dc6-6e515ca089dd")
-	)
-	(wire
-		(pts
-			(xy 151.13 31.75) (xy 151.13 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be51ec8a-0120-4571-be44-1023d71c0de0")
 	)
 	(wire
 		(pts
@@ -753,6 +733,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 34.29) (xy 151.13 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1093862-e77b-4e31-a170-28eafa54fde4")
+	)
+	(wire
+		(pts
 			(xy 63.5 36.83) (xy 63.5 87.63)
 		)
 		(stroke
@@ -760,6 +750,16 @@
 			(type default)
 		)
 		(uuid "f5e117d0-59ec-428b-b80e-6655aadbcbe3")
+	)
+	(wire
+		(pts
+			(xy 158.75 31.75) (xy 88.9 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb0e68b6-3a99-4358-b860-d84cdd19051e")
 	)
 	(global_label "B-"
 		(shape output)
