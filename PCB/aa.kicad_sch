@@ -2340,7 +2340,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Jumper:Jumper_2_PTH_SMD_Combo-NO"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 149.86 121.92 0)
 			(hide yes)
 			(show_name no)

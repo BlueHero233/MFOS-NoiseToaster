@@ -2099,7 +2099,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connectors_JST.pretty-master:JST_XH_B02B-XH-A_02x2.50mm_Straight"
 			(at 38.1 100.33 0)
 			(hide yes)
 			(show_name no)
