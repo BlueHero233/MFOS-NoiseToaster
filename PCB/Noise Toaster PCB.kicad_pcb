@@ -49450,7 +49450,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "Music From Outer Space LLC\nDesign by Ray Wilson\nCC-BY-NC-SA\nRev 0.7.1"
+	(gr_text "Music From Outer Space LLC\nDesign by Ray Wilson\nCC-BY-NC-SA\nRev 0.7.2"
 		(at 177.958 142.902 0)
 		(layer "F.SilkS")
 		(uuid "29fb85bf-9696-4fea-8c76-23f14924b58b")
